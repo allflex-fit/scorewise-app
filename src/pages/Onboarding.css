@@ -1,0 +1,84 @@
+.onboarding-screen {
+  background: linear-gradient(160deg, #4F6EF7 0%, #7C3AED 60%, #4F6EF7 100%);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.onboarding-blob {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 50%;
+  top: -80px;
+  right: -80px;
+}
+
+.onboarding-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding-top: 20px;
+}
+
+.onboarding-content {
+  background: white;
+  border-radius: 32px 32px 0 0;
+  padding: 32px 28px 40px;
+  box-shadow: 0 -10px 40px rgba(0,0,0,0.1);
+}
+
+.onboarding-dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background: #E2E8F0;
+  transition: all 0.3s;
+}
+
+.dot.active {
+  width: 24px;
+  background: #4F6EF7;
+}
+
+.onboarding-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1E293B;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.onboarding-subtitle {
+  font-size: 14px;
+  color: #64748B;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.onboarding-btn {
+  margin-bottom: 20px;
+}
+
+.onboarding-skip {
+  text-align: center;
+  font-size: 13px;
+  color: #94A3B8;
+  cursor: pointer;
+}
+
+.onboarding-skip span {
+  color: #4F6EF7;
+  font-weight: 600;
+}
